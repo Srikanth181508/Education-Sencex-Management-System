@@ -1,0 +1,72 @@
+body{
+text-align:center;
+font-family:Arial, sans-serif;
+padding:20px;
+background:#f5f7fa;
+background-image: url('background.jpg');
+background-size: cover;
+}
+
+h1{
+    color:gold;
+    font-family:"rockwell extra bold";
+}
+
+h2, h3, label{
+    color:gold;
+    font-family:"rockwell extra bold";
+}
+
+.form-row{
+text-align:center;
+display:flex;
+gap:10px;
+margin-bottom:10px;
+flex-wrap:wrap;
+}
+
+input,select{
+text-align:center;
+padding:10px;
+width:220px;
+}
+
+button{
+background:#13c316;
+color: #d41818;
+padding:10px 20px;
+cursor:pointer;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+background:white;
+}
+
+th{
+background:#0066cc;
+color:white;
+}
+
+th,td{
+padding:8px;
+border:1px solid #ddd;
+text-align:center;
+}
+
+.dashboard{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+margin-top:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 0 10px rgba(0,0,0,0.15);
+}

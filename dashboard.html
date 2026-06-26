@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Education Sencex Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Education Sencex Dashboard</h1>
+
+<h3>Enter Student Data</h3>
+
+<div class="form-row">
+<input type="text" id="name" placeholder="Student Name">
+<input type="date" id="dob">
+
+<select id="gender">
+<option>Male</option>
+<option>Female</option>
+</select>
+
+<input type="number" id="age" placeholder="Age">
+</div>
+
+<div class="form-row">
+<input type="text" id="state" placeholder="State">
+<input type="text" id="district" placeholder="District">
+<input type="text" id="address" placeholder="Address">
+</div>
+
+<div class="form-row">
+
+<select id="10 grade">
+<option>O</option>
+<option>A+</option>
+<option>A</option>
+<option>B+</option>
+<option>B</option>
+<option>C</option>
+<option>P</option>
+<option>F</option>
+</select>
+
+<select id="12 grade">
+<option>O</option>
+<option>A+</option>
+<option>A</option>
+<option>B+</option>
+<option>B</option>
+<option>C</option>
+<option>P</option>
+<option>F</option>
+</select>
+
+</div>
+
+<div class="form-row">
+<input type="number" id="q10" placeholder="Quarterly Mark -10th">
+<input type="number" id="h10" placeholder="Half Yearly Mark -10th">
+<input type="number" id="a10" placeholder="Annual HSC Mark -10th">
+</div>
+
+<div class="form-row">
+<input type="number" id="q12" placeholder="Quarterly Mark -12th">
+<input type="number" id="h12" placeholder="Half Yearly Mark -12th">
+<input type="number" id="a12" placeholder="Annual SSLC Mark -12th">
+</div>
+
+<div class="form-row">
+<input type="number" id="passscore" placeholder="Passing Score">
+<button onclick="addData()">Add Data</button>
+</div>
+
+<hr>
+
+<h3>Upload Dataset (CSV)</h3>
+
+<input type="file" id="fileUpload" accept=".csv">
+<button onclick="uploadCSV()">Upload File</button>
+
+<hr>
+
+<table border="1" id="table">
+
+<tr>
+<th>S.NO</th>
+<th>NAME</th>
+<th>DOB</th>
+<th>GENDER</th>
+<th>AGE</th>
+<th>STATE</th>
+<th>DISTRICT</th>
+<th>ADDRESS</th>
+<th>GRADE 6th-9th</th>
+<th>GRADE 10th-12th</th>
+<th>QTR-10</th>
+<th>HALF-10</th>
+<th>ANNUAL-10</th>
+<th>QTR-12</th>
+<th>HALF-12</th>
+<th>ANNUAL-12</th>
+<th>PASS SCORE</th>
+<th>RESULT</th>
+</tr>
+
+</table>
+
+<hr>
+
+<h2>Analytics Dashboard</h2>
+
+<div class="dashboard">
+
+<div class="card">
+<h3>Total Students</h3>
+<p id="totalStudents">0</p>
+</div>
+
+<div class="card">
+<h3>Pass Students</h3>
+<p id="passStudents">0</p>
+</div>
+
+<div class="card">
+<h3>Fail Students</h3>
+<p id="failStudents">0</p>
+</div>
+
+<div class="card">
+<h3>Pass Percentage</h3>
+<p id="passPercent">0%</p>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
